@@ -12,7 +12,6 @@ I'm looking for a **Werkstudent role in software development or AI/ML engineerin
 - **Kommilo**: an app for Israeli students in Germany to find each other by city, university and field,
   with a feed and direct messages. One React Native/Expo codebase for iPhone, Android and web,
   Supabase/PostgreSQL with row-level security, AI moderation in four languages, GDPR export and delete.
-- **Hirfa** (earlier): Arabic-first local service marketplace, live on the App Store.
 
 Most of my work is in private repos, so ask me if you'd like a walkthrough.
 
