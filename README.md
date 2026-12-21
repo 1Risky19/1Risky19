@@ -1,17 +1,32 @@
 ### Hey, I'm Wasim 👋
 
-CS student at TU Dortmund, but most of my real learning happens outside the lecture hall.
+Computer Science student at TU Dortmund (B.Sc.) and independent software builder, based in Dortmund.
+I'm looking for a **Werkstudent role in software development or AI/ML engineering**.
 
-I build full-stack apps — React Native on the front, Node/Express and PostgreSQL on the back — and I ship fast. If I have an idea, it usually turns into a working app within weeks, not months.
+## What I'm building
 
-Right now I'm focused on my own projects. [Hirfa](https://github.com/) is live on the App Store. Beyond that, I mostly build privately — a few things in progress I'm not ready to share yet.
+- **Pharmacy operating system** (in development): register, inventory, dispensing, stock counting,
+  purchasing and reporting in one system for independent pharmacies. Hebrew-first (RTL), works offline,
+  append-only audit trail, encrypted patient data.
+  TypeScript · Node.js/Express · PostgreSQL · React · Docker
+- **Kommilo**: an app for Israeli students in Germany to find each other by city, university and field,
+  with a feed and direct messages. One React Native/Expo codebase for iPhone, Android and web,
+  Supabase/PostgreSQL with row-level security, AI moderation in four languages, GDPR export and delete.
+- **Hirfa** (earlier): Arabic-first local service marketplace, live on the App Store.
 
-I lean on Claude Code a lot to move fast, but the architecture, decisions, and debugging are all mine.
+Most of my work is in private repos, so ask me if you'd like a walkthrough.
 
-Still early in my CS journey, but I'd rather learn by building real things than by sitting through tutorials.
+## Stack
 
-**How I think:**
+React Native · Expo · TypeScript · Node.js · Express · PostgreSQL · Supabase · Python · PyTorch · Docker · Java · Spring Boot
+
+## How I think
 
 - I'd rather ship something broken than plan something perfect
-- Code is just the easy part — figuring out what's worth building is the real work
+- Code is the easy part; figuring out what's worth building is the real work
 - If it's not live, it doesn't count
+
+I use Claude Code a lot to move fast, but the architecture, decisions and debugging are mine.
+
+Languages: Arabic (native), German (C1), English (C1), Hebrew (B2)
+LinkedIn: linkedin.com/in/wasim-mahamid
